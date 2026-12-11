@@ -18,3 +18,5 @@ desktop.ini
 # *.mp4
 # *.mov
 # *.zip
+# 插件本地配置
+.claudian/
